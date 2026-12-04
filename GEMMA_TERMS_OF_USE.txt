@@ -1,0 +1,5 @@
+﻿Gemma is provided under and subject to the Gemma Terms of Use found at:
+https://ai.google.dev/gemma/terms
+
+Before publishing publicly on GitHub Releases, paste the full official text
+from https://ai.google.dev/gemma/terms into this file.
